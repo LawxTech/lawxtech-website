@@ -1,12 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
-import { SUMMIT_TICKETS_URL } from "@/lib/constants";
 
 const pageLinks = [
   { href: "/", label: "Home" },
   { href: "/about-us", label: "About Us" },
   { href: "/blogs", label: "Blogs" },
   { href: "/series", label: "Series" },
+  { href: "/summit-awards", label: "Summit & Awards" },
   { href: "/careers", label: "Careers" },
   { href: "/contact-us", label: "Contact Us" },
 ];
@@ -19,10 +19,6 @@ const getInvolvedLinks = [
   {
     href: "https://forms.gle/Uba4R8QKKeiufVUj6",
     label: "Volunteer With Us",
-  },
-  {
-    href: SUMMIT_TICKETS_URL,
-    label: "Register for Summit",
   },
   {
     href: "https://forms.gle/ee4eCViprcSn4DE87",
