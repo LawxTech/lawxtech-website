@@ -14,15 +14,13 @@ import {
 } from "framer-motion";
 import { slideInLeft, fadeIn, staggerContainer } from "@/lib/animations";
 import { Menu, X } from "lucide-react";
-import AnnouncementMarquee from "../home/AnnouncementMarquee";
 
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about-us", label: "About Us" },
   { href: "/series", label: "Series" },
   { href: "/summit-awards", label: "Summit" },
-  { href: "/sponsors", label: "Sponsors" },
-  { href: "/careers", label: "Careers" },
+  // { href: "/careers", label: "Careers" }, // hidden while not recruiting; still linked from the footer
   // { href: "/blogs", label: "Blogs" },
   { href: "/contact-us", label: "Contact Us" },
 ];
@@ -113,7 +111,6 @@ export default function Header() {
   return (
     <>
       <motion.header className={headerClassName} style={headerMotionStyle}>
-        <AnnouncementMarquee />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 min-h-18 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2 shrink-0">
             <Image

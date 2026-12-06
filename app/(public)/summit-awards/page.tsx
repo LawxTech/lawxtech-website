@@ -1,83 +1,72 @@
+import Image from "next/image";
 import Link from "next/link";
+import { ArrowRight, Images } from "lucide-react";
 import { buildMetadata } from "@/lib/metadata";
-import UpcomingSummitSection from "@/components/summit/UpcomingSummitSection";
-import SummitCountdownSection from "@/components/summit/SummitCountdownSection";
-import AwardsNominationsSection from "@/components/summit/AwardsNominationsSection";
-import PastEditionsSection from "@/components/summit/PastEditionsSection";
+import { summitHeroPhoto } from "@/components/summit/gallery";
+import SummitGallerySection from "@/components/summit/SummitGallerySection";
 import SummitSponsorsSection from "@/components/sponsors/SummitSponsorsSection";
+import WhySponsorSection from "@/components/sponsors/WhySponsorSection";
+import SponsorshipPackages from "@/components/sponsors/SponsorshipPackages";
+import SponsorContactSection from "@/components/sponsors/SponsorContactSection";
 
 export const metadata = buildMetadata({
   title: "Summit & Awards",
   description:
-    "The Law x Tech Summit — Africa's flagship gathering for lawyers and technologists. Celebrating excellence through awards, keynotes, and community.",
+    "The Law x Tech Summit & Awards: highlights and photos from the 2026 edition, the sponsors who made it possible, and how to partner with us on the next one.",
 });
 
 export default function SummitAwardsPage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-white py-20 border-b border-border-brand">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <span className="text-teal text-sm font-semibold uppercase tracking-widest">
-            Summit & Awards
+      <section className="relative isolate overflow-hidden bg-navy">
+        <Image
+          src={summitHeroPhoto.src}
+          alt={summitHeroPhoto.alt}
+          placeholder="blur"
+          fill
+          priority
+          sizes="100vw"
+          className="-z-10 object-cover object-[30%_50%] sm:object-[50%_40%]"
+        />
+        <div className="absolute inset-0 -z-10 bg-linear-to-t from-[#030d1a] via-[#030d1a]/55 to-[#030d1a]/10" />
+        <div className="absolute inset-0 -z-10 bg-linear-to-r from-[#030d1a]/60 via-transparent to-transparent" />
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[70vh] flex flex-col justify-end pt-40 pb-14 sm:pb-20">
+          <span className="text-white/70 text-sm font-semibold uppercase tracking-widest">
+            Summit &amp; Awards 2026
           </span>
-          <h1 className="mt-3 text-4xl sm:text-5xl font-bold text-navy tracking-tight">
-            The Law x Tech Summit
+          <h1 className="mt-3 max-w-3xl text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-[1.05]">
+            The Law x Tech Summit &amp; Awards
           </h1>
-          <p className="mt-5 text-muted-brand text-base leading-relaxed">
-            Our flagship annual event — bringing together legal tech leaders,
-            celebrating excellence, and shaping the future of law and technology
-            in Africa.
+          <p className="mt-5 max-w-xl text-white/80 text-base leading-relaxed">
+            Thank you to everyone who joined us at The Zone, Lagos on 28
+            November 2026 to spotlight Nigerian legal technology.
           </p>
-          <div className="mt-6 mx-auto w-16 h-1 bg-teal rounded-full" />
-        </div>
-      </section>
-
-      <UpcomingSummitSection />
-      <SummitCountdownSection />
-      <SummitSponsorsSection />
-      <AwardsNominationsSection />
-      {/* <PastEditionsSection /> */}
-
-      {/* Bottom CTA */}
-      <section className="bg-navy py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
-              <h3 className="text-xl font-bold text-white mb-3">
-                Sponsor the Summit
-              </h3>
-              <p className="text-white/70 text-sm leading-relaxed mb-6">
-                Partner with us to put your brand in front of Nigeria&apos;s
-                most engaged legal tech community. Reach decision-makers,
-                innovators, and the next generation of legal professionals.
-              </p>
-              <Link
-                href="/sponsors"
-                className="inline-flex items-center px-6 py-3 bg-teal text-white font-semibold rounded-lg hover:bg-teal-dark transition-colors text-sm"
-              >
-                See Packages
-              </Link>
-            </div>
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
-              <h3 className="text-xl font-bold text-white mb-3">
-                Speak or Partner
-              </h3>
-              <p className="text-white/70 text-sm leading-relaxed mb-6">
-                Are you a legal tech expert, founder, or organisation? Join us
-                as a speaker, nominator, or event partner and help us raise the
-                bar for legal tech in Africa.
-              </p>
-              <a
-                href="mailto:info@lawxtech.org?subject=Summit Speaker / Partner Enquiry"
-                className="inline-flex items-center px-6 py-3 border border-white/30 text-white font-semibold rounded-lg hover:bg-white/10 transition-colors text-sm"
-              >
-                Send a Note
-              </a>
-            </div>
+          <div className="mt-8 flex flex-col sm:flex-row gap-3">
+            <Link
+              href="#gallery"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-teal text-white font-semibold rounded-xl hover:bg-teal-dark transition-colors text-sm"
+            >
+              <Images className="w-4 h-4" aria-hidden="true" />
+              View the Gallery
+            </Link>
+            <Link
+              href="#sponsor"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 border border-white/25 text-white font-semibold rounded-xl hover:bg-white/10 transition-colors text-sm backdrop-blur-sm"
+            >
+              Sponsor the Next Edition
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </section>
+
+      <SummitGallerySection />
+      <SummitSponsorsSection />
+      <WhySponsorSection />
+      <SponsorshipPackages />
+      <SponsorContactSection />
     </>
   );
 }
