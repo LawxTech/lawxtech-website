@@ -62,7 +62,7 @@ export default function SummitSponsorsSection() {
             Thank You to Our Sponsors
           </h2>
           <p className="mt-4 text-muted-brand text-base leading-relaxed">
-            The organisations and individuals making this year&apos;s summit
+            The organisations and individuals who made this year&apos;s summit
             possible.
           </p>
         </div>

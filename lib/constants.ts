@@ -2,6 +2,7 @@ export const SUMMIT_DATE_ISO = "2026-11-28T09:00:00+01:00";
 export const SUMMIT_DATE = new Date(SUMMIT_DATE_ISO);
 export const SUMMIT_DATE_LABEL = "November 28, 2026";
 export const SUMMIT_TIME_LABEL = "9:00 AM WAT";
+export const SUMMIT_GALLERY_URL = "https://ghodzeye.pixieset.com/lawxtech/";
 export const SUMMIT_TICKETS_URL =
   "https://tix.africa/discover/lawxtechsummitandawards";
 export const SUMMIT_VENUE_LABEL = "The Zone, Gbagada, Lagos";

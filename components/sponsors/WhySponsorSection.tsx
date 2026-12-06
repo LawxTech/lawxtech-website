@@ -6,7 +6,7 @@ import { sponsorReasons } from "@/lib/data/sponsorship";
 
 export default function WhySponsorSection() {
   return (
-    <section className="bg-surface py-12 sm:py-24">
+    <section id="sponsor" className="bg-surface py-12 sm:py-24 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           variants={slideUp}
