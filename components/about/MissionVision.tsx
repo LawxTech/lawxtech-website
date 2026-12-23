@@ -26,11 +26,12 @@ export default function MissionVision() {
               What We Set Out to Do
             </h2>
             <p className="mt-5 text-muted-brand leading-relaxed text-sm">
-              At Law x Tech, our mission is to bridge the gap between the worlds
-              of law and technology, providing a dynamic platform where lawyers
-              and law students can explore, learn, and thrive in the
-              ever-evolving landscape of legal tech. Through insightful
-              sessions, expert guidance, and collaborative networking, we
+              At Law x Tech, our mission is to bridge the gap between law and
+              technology through practical education, industry intelligence,
+              strategic advisory, community building and innovation. We provide
+              a dynamic platform where lawyers and law students can explore,
+              learn, and thrive in the ever-evolving landscape of legal tech.
+              Through insightful sessions, expert guidance, and collaborative networking, we
               empower our participants to embrace innovation, cultivate
               expertise, and pioneer positive change at the intersection of law
               and technology.
@@ -49,12 +50,9 @@ export default function MissionVision() {
               Where We Are Headed
             </h2>
             <p className="mt-5 text-muted-brand leading-relaxed text-sm">
-              Our vision is to pioneer a transformed legal profession by
-              empowering legal minds with the skills to navigate technology. We
-              envision tech-savvy lawyers who integrate innovation and drive
-              impact, shaping a collaborative future in law and tech, either
-              rooted in law or aspiring to transition to tech, with Law x Tech
-              series as the catalyst.
+              Our vision is to become Nigeria&apos;s leading legal technology
+              ecosystem and a trusted gateway to the African legal technology
+              market.
             </p>
           </motion.div>
         </motion.div>

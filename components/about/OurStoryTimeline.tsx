@@ -44,13 +44,13 @@ const milestones = [
     year: "2026",
     title: "Community Grows to 2000+",
     description:
-      "We grew to over 2,000 community members — lawyers, law students, and tech professionals united by a shared belief in the future of legal tech in Africa.",
+      "We grew to over 2,000 community members — lawyers, law students, and tech professionals united by a shared belief in the future of legal tech in Nigeria.",
   },
   {
     year: "2026",
     title: "Recognized Thought Leader",
     description:
-      "Law x Tech rebranded from just a community to a recognized thought leader in legal tech, shaping conversations and setting the agenda for law and technology across Africa.",
+      "Law x Tech rebranded from just a community to a recognized thought leader in legal tech, shaping conversations and setting the agenda for law and technology in Nigeria.",
   },
 ];
 

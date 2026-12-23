@@ -54,7 +54,7 @@ export default function UpcomingSummitSection() {
                 The Law x Tech Summit & Awards
               </h3>
               <p className="text-white/70 text-base leading-relaxed mb-8">
-                Africa&apos;s premier gathering for lawyers and technologists
+                Nigeria&apos;s premier gathering for lawyers and technologists
                 returns on {SUMMIT_DATE_LABEL}. Join us in Lagos for keynotes,
                 panels, and the industry&apos;s biggest awards night.
               </p>

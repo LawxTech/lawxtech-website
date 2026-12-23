@@ -9,7 +9,7 @@ const services = [
     icon: <CalendarDays className="w-6 h-6" />,
     title: "Industry Relevant Events",
     description:
-      "Law x Tech designs and produces high-impact legal tech events across Africa, from Nigeria's flagship Law x Tech Summit & Awards to intimate networking sessions and virtual webinars. We bring together lawyers, founders, regulators, and technologists in spaces that spark conversations, build careers, and shape the future of law on the continent.",
+      "Law x Tech designs and produces high-impact legal tech events across Nigeria, from our flagship Law x Tech Summit & Awards to intimate networking sessions and virtual webinars. We bring together lawyers, founders, regulators, and technologists in spaces that spark conversations, build careers, and shape the future of law in Nigeria.",
     tags: [
       "Conferences",
       "Awards Ceremonies",
@@ -33,7 +33,7 @@ const services = [
     icon: <Megaphone className="w-6 h-6" />,
     title: "Brand Marketing",
     description:
-      "Law x Tech connects brands with Africa's most engaged legal tech audience. Through sponsorships, event partnerships, content collaborations, and spotlight features, we help organisations build visibility and credibility within the legal technology ecosystem across Nigeria and the continent.",
+      "Law x Tech connects brands with Nigeria's most engaged legal tech audience. Through sponsorships, event partnerships, content collaborations, and spotlight features, we help organisations build visibility and credibility within the legal technology ecosystem across Nigeria.",
     tags: [
       "Sponsorships",
       "Content Partnerships",
@@ -62,7 +62,7 @@ export default function WhatWeDoSection() {
           </h2>
           <p className="mt-4 text-muted-brand max-w-2xl mx-auto text-base leading-relaxed">
             From flagship events to corporate training and brand partnerships,
-            Law x Tech is building Africa&apos;s legal tech ecosystem one
+            Law x Tech is building Nigeria&apos;s legal tech ecosystem one
             programme at a time.
           </p>
         </motion.div>
