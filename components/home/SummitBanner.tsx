@@ -119,7 +119,7 @@ export default function SummitBanner() {
               variants={slideUp}
               className="mt-3 text-white/80 text-base font-medium"
             >
-              The Annual Convergence of Law and Technology in Africa
+              The Annual Convergence of Law and Technology in Nigeria
             </motion.p>
 
             {/* Meta */}

@@ -22,7 +22,7 @@ export default function WhySponsorSection() {
             Why sponsor the Summit?
           </h2>
           <p className="mt-4 text-muted-brand max-w-2xl mx-auto text-base leading-relaxed">
-            The Law x Tech Summit &amp; Awards is where Africa&apos;s legal and
+            The Law x Tech Summit &amp; Awards is where Nigeria&apos;s legal and
             technology communities meet — a platform for thought leadership,
             brand visibility and the relationships that move the ecosystem
             forward.

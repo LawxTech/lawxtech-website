@@ -49,7 +49,7 @@ export default function HeroSection() {
           animate="visible"
           className="text-[41px] sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-[1.05] tracking-tight max-w-4xl"
         >
-          Africa&apos;s Home for <br className="hidden sm:block" />
+          Nigeria&apos;s Home for <br className="hidden sm:block" />
           Law x <span className="text-teal">Technology</span>
         </motion.h1>
 
@@ -60,8 +60,8 @@ export default function HeroSection() {
           animate="visible"
           className="mt-6 text-sm sm:text-base lg:text-[17px] text-white/80 leading-relaxed max-w-xl"
         >
-          Connecting lawyers, founders, and innovators building the future of
-          law across Nigeria and Africa.
+          Helping legal technology companies grow, legal institutions
+          transform and legal professionals thrive in the digital age.
         </motion.p>
 
         <motion.div

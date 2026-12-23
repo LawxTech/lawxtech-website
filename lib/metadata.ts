@@ -10,7 +10,7 @@ export function buildMetadata(overrides: Partial<Metadata> = {}): Metadata {
       template: "%s | Law x Tech",
     },
     description:
-      "Law x Tech is Africa's leading platform at the intersection of law and technology - powering events, training, and recognition for lawyers in legal tech across Nigeria and beyond.",
+      "Law x Tech is Nigeria's leading platform at the intersection of law and technology - powering events, training, and recognition for lawyers in legal tech.",
     keywords: [
       "Law x Tech",
       "Legal Tech Africa",
@@ -31,9 +31,9 @@ export function buildMetadata(overrides: Partial<Metadata> = {}): Metadata {
       locale: "en_NG",
       url: baseUrl,
       siteName: "Law x Tech",
-      title: "Law x Tech — Africa's Home for Law & Technology",
+      title: "Law x Tech — Nigeria's Home for Law & Technology",
       description:
-        "Law x Tech is Africa's leading platform at the intersection of law and technology - powering events, training, and recognition for lawyers in legal tech across Nigeria and beyond.",
+        "Law x Tech is Nigeria's leading platform at the intersection of law and technology - powering events, training, and recognition for lawyers in legal tech.",
       images: [
         {
           url: "/assets/logo/logo_2.JPG",
@@ -48,9 +48,9 @@ export function buildMetadata(overrides: Partial<Metadata> = {}): Metadata {
       card: "summary_large_image",
       site: "@LawxTech",
       creator: "@LawxTech",
-      title: "Law x Tech — Africa's Home for Law & Technology",
+      title: "Law x Tech — Nigeria's Home for Law & Technology",
       description:
-        "Law x Tech is Africa's leading platform at the intersection of law and technology - powering events, training, and recognition for lawyers in legal tech across Nigeria and beyond.",
+        "Law x Tech is Nigeria's leading platform at the intersection of law and technology - powering events, training, and recognition for lawyers in legal tech.",
       images: ["/assets/logo/logo_2.JPG"],
       ...overrides.twitter,
     },
@@ -65,7 +65,7 @@ export const organizationJsonLd = {
   url: baseUrl,
   logo: `${baseUrl}/assets/logo/logo_2.JPG`,
   description:
-    "Law x Tech is Africa's leading platform at the intersection of law and technology - powering events, training, and recognition for lawyers in legal tech across Nigeria and beyond.",
+    "Law x Tech is Nigeria's leading platform at the intersection of law and technology - powering events, training, and recognition for lawyers in legal tech.",
   foundingDate: "2023",
   founder: { "@type": "Person", name: "Sopuruchi Rufus" },
   sameAs: [
