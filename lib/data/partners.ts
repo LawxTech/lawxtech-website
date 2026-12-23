@@ -107,7 +107,7 @@ export const partners: Partner[] = [
     tagline: "Your event, our priority.",
     body: [
       "Ruchi's Agency & Events partnered with us on the Law x Tech Summit & Awards 2026.",
-      "The summit took place on Saturday, 28 November 2026 at The Zone, Gbagada, Lagos, bringing together lawyers, founders, regulators, and technologists shaping the future of law in Africa.",
+      "The summit took place on Saturday, 28 November 2026 at The Zone, Gbagada, Lagos, bringing together lawyers, founders, regulators, and technologists shaping the future of law in Nigeria.",
     ],
     tags: ["#LawxTech", "#LxTSummit2026", "#Events"],
   },

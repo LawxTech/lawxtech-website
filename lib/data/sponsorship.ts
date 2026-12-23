@@ -34,7 +34,7 @@ export const sponsorStats: SponsorStat[] = [
 ];
 
 export const sponsorReasons: string[] = [
-  "Align your brand with Africa's leading platform at the intersection of law and technology.",
+  "Align your brand with Nigeria's leading platform at the intersection of law and technology.",
   "Reach an engaged audience of lawyers, founders, regulators and technologists in one room.",
   "Put your product in front of the people who decide what legal tools their firms adopt.",
   "Stay visible year-round through our series, community channels and post-event content.",
@@ -185,7 +185,7 @@ export const sponsorTiers: SponsorTier[] = [
   {
     slug: "product-exhibition-partner",
     name: "Product & Exhibition Partner",
-    tagline: "Put your product in front of Africa's legal tech builders.",
+    tagline: "Put your product in front of Nigeria's legal tech builders.",
     price: "On request",
     groups: [
       {

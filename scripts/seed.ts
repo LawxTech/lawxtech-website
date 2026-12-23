@@ -89,7 +89,7 @@ async function run() {
         content: `<h2>A Community Built on a Belief</h2>
 <p>In 2022, a small group of Nigerian lawyers noticed something: the profession they loved was evolving faster than most practitioners could keep up with. Contract review tools powered by AI, court management software, e-filing systems, and legal research platforms were quietly reshaping the practice of law around the world — yet the conversation was barely audible in Nigeria's legal corridors.</p>
 <p>Law x Tech was born from that silence.</p>
-<p>We set out to create Africa's most vibrant community for legal professionals who want to understand, adopt, and shape the technology transforming their industry.</p>
+<p>We set out to create Nigeria's most vibrant community for legal professionals who want to understand, adopt, and shape the technology transforming their industry.</p>
 <h2>What We Do</h2>
 <p>At our core, we are a community — but we are also a movement. We host summits that bring together lawyers, technologists, regulators, and investors. We publish newsletters that translate complex tech concepts into language that practising lawyers can act on. We run a series of workshops and webinars that give participants hands-on experience with the tools redefining modern legal practice.</p>
 <p>Every programme we run is guided by one question: <strong>how does this help a Nigerian legal professional do their job better, build their practice smarter, or create more access to justice?</strong></p>
