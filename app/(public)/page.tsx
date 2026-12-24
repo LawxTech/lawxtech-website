@@ -9,7 +9,7 @@ import JoinMovementSection from "@/components/home/JoinMovementSection";
 import CommunityChannelsSection from "@/components/home/CommunityChannelsSection";
 
 export const metadata = buildMetadata({
-  title: "Law x Tech — Nigeria's Home for Law & Technology",
+  title: { absolute: "Law x Tech — Nigeria's Home for Law & Technology" },
 });
 
 export default function HomePage() {
