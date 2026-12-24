@@ -2,44 +2,33 @@
 
 import { motion } from "framer-motion";
 import { staggerContainer, scaleIn, slideUp } from "@/lib/animations";
-import { CalendarDays, GraduationCap, Megaphone } from "lucide-react";
+import {
+  BriefcaseBusiness,
+  ChartNoAxesCombined,
+  GraduationCap,
+  Mic,
+} from "lucide-react";
 
 const services = [
   {
-    icon: <CalendarDays className="w-6 h-6" />,
-    title: "Industry Relevant Events",
-    description:
-      "Law x Tech designs and produces high-impact legal tech events across Nigeria, from our flagship Law x Tech Summit & Awards to intimate networking sessions and virtual webinars. We bring together lawyers, founders, regulators, and technologists in spaces that spark conversations, build careers, and shape the future of law in Nigeria.",
-    tags: [
-      "Conferences",
-      "Awards Ceremonies",
-      "Networking Events",
-      "Virtual Webinars",
-    ],
-  },
-  {
     icon: <GraduationCap className="w-6 h-6" />,
-    title: "Corporate Training",
-    description:
-      "We deliver practical, engaging legal tech training for law firms, corporate legal departments, and lawyers in financial institutions and professional bodies. From AI in legal practice to product thinking for lawyers, our programmes are designed to upskill legal professionals for the demands of a technology-driven industry.",
-    tags: [
-      "In-house Training",
-      "Cohort Programmes",
-      "Workshops",
-      "Custom Curricula",
-    ],
+    title: "LxT Academy",
+    description: "Practical training, AI literacy and professional upskilling.",
   },
   {
-    icon: <Megaphone className="w-6 h-6" />,
-    title: "Brand Marketing",
-    description:
-      "Law x Tech connects brands with Nigeria's most engaged legal tech audience. Through sponsorships, event partnerships, content collaborations, and spotlight features, we help organisations build visibility and credibility within the legal technology ecosystem across Nigeria.",
-    tags: [
-      "Sponsorships",
-      "Content Partnerships",
-      "Brand Spotlights",
-      "Community Campaigns",
-    ],
+    icon: <ChartNoAxesCombined className="w-6 h-6" />,
+    title: "LxT Intelligence",
+    description: "Industry reports, market research and legal tech insights.",
+  },
+  {
+    icon: <Mic className="w-6 h-6" />,
+    title: "LxT Media & Events",
+    description: "Founder interviews, product demos, summit and awards.",
+  },
+  {
+    icon: <BriefcaseBusiness className="w-6 h-6" />,
+    title: "LxT Advisory",
+    description: "Market expansion, growth strategy and technology adoption.",
   },
 ];
 
@@ -61,9 +50,9 @@ export default function WhatWeDoSection() {
             Our Services
           </h2>
           <p className="mt-4 text-muted-brand max-w-2xl mx-auto text-base leading-relaxed">
-            From flagship events to corporate training and brand partnerships,
-            Law x Tech is building Nigeria&apos;s legal tech ecosystem one
-            programme at a time.
+            From training and industry intelligence to media, events and
+            advisory, Law x Tech is building Nigeria&apos;s legal tech ecosystem
+            one programme at a time.
           </p>
         </motion.div>
 
@@ -72,7 +61,7 @@ export default function WhatWeDoSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-80px" }}
-          className="grid grid-cols-1 lg:grid-cols-3 gap-6"
+          className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-5xl mx-auto"
         >
           {services.map((service) => (
             <motion.div
@@ -110,16 +99,6 @@ export default function WhatWeDoSection() {
                 <p className="text-muted-brand text-sm leading-relaxed flex-1">
                   {service.description}
                 </p>
-                <div className="mt-6 flex flex-wrap gap-2">
-                  {service.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="text-xs font-medium text-teal bg-teal/8 px-3 py-1 rounded-full border border-teal/15"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
               </div>
             </motion.div>
           ))}
