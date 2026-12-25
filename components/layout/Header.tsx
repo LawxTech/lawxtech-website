@@ -20,7 +20,7 @@ const navLinks = [
   { href: "/about-us", label: "About Us" },
   { href: "/series", label: "Series" },
   { href: "/summit-awards", label: "Summit" },
-  // { href: "/careers", label: "Careers" }, // hidden while not recruiting; still linked from the footer
+  // { href: "/careers", label: "Careers" }, // hidden while not recruiting; also hidden in the footer
   // { href: "/blogs", label: "Blogs" },
   { href: "/contact-us", label: "Contact Us" },
 ];
